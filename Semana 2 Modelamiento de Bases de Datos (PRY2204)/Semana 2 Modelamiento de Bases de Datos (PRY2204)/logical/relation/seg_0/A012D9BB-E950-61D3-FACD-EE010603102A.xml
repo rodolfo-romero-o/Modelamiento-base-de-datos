@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Empleado-Administrativo" directorySegmentName="seg_0" id="A012D9BB-E950-61D3-FACD-EE010603102A">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-18 00:02:46 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<sourcePk>EC6D5446-720E-5E5A-0066-5AF4DF5A29BE</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>20498171-8FA9-24FB-7321-E5335D935845</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>B6BAA952-BF4B-9EDA-DD4E-D2A4C07F29AE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

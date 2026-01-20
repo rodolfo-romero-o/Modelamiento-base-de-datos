@@ -1,0 +1,5 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.relational.RelationalDesign>
+   <object objectType="Table" objectID="E2250618-8AE8-83B1-8451-850B824BCB71" name="Avion" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="19F23025-718F-70A0-DD97-286E5F36F696" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="6D53A4FE-3549-B8BE-890D-676A787C2859" name="Equipaje" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="19F23025-718F-70A0-DD97-286E5F36F696" propertySourceId="" propertyTargetId=""/>
+</oracle.dbtools.crest.model.design.relational.RelationalDesign>

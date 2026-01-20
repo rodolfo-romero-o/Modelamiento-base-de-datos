@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E2250618-8AE8-83B1-8451-850B824BCB71" name="Avion">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:00:06 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+</Table>

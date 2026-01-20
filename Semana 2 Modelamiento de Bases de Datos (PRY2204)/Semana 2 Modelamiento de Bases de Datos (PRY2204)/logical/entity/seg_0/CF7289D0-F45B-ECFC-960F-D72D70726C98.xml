@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="CF7289D0-F45B-ECFC-960F-D72D70726C98" name="Avion">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:11:50 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="matricula" id="DE451BD8-A767-1290-D30F-92D799609E62">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:23:21 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="marca" id="A3499DB2-1FB1-29F8-6A21-74E57A0E1A9A">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:23:35 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="D0E09140-090F-F196-0D22-A4121B74B226">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:23:39 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="capacidad" id="BB8E6367-95A3-F135-C58E-B15B5E3FCA29">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:23:49 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>70</dataTypePrecision>
+<ownDataTypeParameters>,70,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A04A7C0D-1759-8953-C5B9-D03D5A1E8015" name="Avion PK">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-17 23:23:28 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DE451BD8-A767-1290-D30F-92D799609E62</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

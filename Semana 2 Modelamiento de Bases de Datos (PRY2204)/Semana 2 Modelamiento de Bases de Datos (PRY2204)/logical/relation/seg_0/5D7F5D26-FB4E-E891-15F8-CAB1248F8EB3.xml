@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Avion-Vuelo" directorySegmentName="seg_0" id="5D7F5D26-FB4E-E891-15F8-CAB1248F8EB3">
+<createdBy>rodol</createdBy>
+<createdTime>2026-01-18 00:00:12 UTC</createdTime>
+<ownerDesignName>Semana 2 Modelamiento de Bases de Datos (PRY2204)</ownerDesignName>
+<engineerTo>
+<item key="19F23025-718F-70A0-DD97-286E5F36F696" value="true"/>
+</engineerTo>
+<sourcePk>A04A7C0D-1759-8953-C5B9-D03D5A1E8015</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>CF7289D0-F45B-ECFC-960F-D72D70726C98</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>60219F6C-7633-0E4C-A819-50809A0863E0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
